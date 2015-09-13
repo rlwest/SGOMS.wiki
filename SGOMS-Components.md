@@ -1,4 +1,4 @@
-[Operators](Operators)
-Methods
-Unit Tasks
-Planning Units
+- [Operators](Operators)
+- Methods
+- Unit Tasks
+- Planning Units
