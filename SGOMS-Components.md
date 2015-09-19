@@ -1,3 +1,4 @@
+- [Goals](Goals)
 - [Operators](Operators)
 - Methods
 - Unit Tasks
