@@ -1,5 +1,6 @@
 - [Goals](Goals)
 - [Operators](Operators)
-- Methods
+- [Methods](Methods)
+- [Selection Rules](Selection Rules)
 - Unit Tasks
 - Planning Units
