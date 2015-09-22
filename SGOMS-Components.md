@@ -1,5 +1,6 @@
 - [Goals](Goals)
 - [Operators](Operators)
+- [Flow Operators](Flow Operators)
 - [Methods](Methods)
 - [Selection Rules](Selection Rules)
 - Unit Tasks
