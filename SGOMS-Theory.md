@@ -1,5 +1,5 @@
 Theory issues related to SGOMS
 
-- [Time](Time)
+- [Time Scale](Time Scale)
 - [System Levels](System Levels)
 
