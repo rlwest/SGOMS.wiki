@@ -1,5 +1,5 @@
 ### Welcome to the SGOMS wiki!
 # 
-- [About SGOMS](About SGOMS)
+- [About SGOMS](https://github.com/rlwest/SGOMS/wiki/About-SGOMS)
 - [SGOMS Components](SGOMS Components)
 - [SGOMS Theory](SGOMS Theory)
